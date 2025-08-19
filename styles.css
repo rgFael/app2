@@ -1,0 +1,182 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.form-section, .hotels, .match-section, .resumen-section, .botones-simulacion {
+    background-color: #1e1e1e;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    background-color: #ff9800;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+
+.hotels {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.hotel {
+    flex: 1;
+    min-width: 250px;
+    background-color: #292929;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background-color: #3a3a3a;
+    margin-top: 5px;
+    padding: 5px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+li img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+    object-fit: cover;
+}
+
+li .acciones {
+    display: flex;
+    gap: 5px;
+}
+
+li button {
+    width: auto;
+    padding: 2px 6px;
+    font-size: 0.8em;
+    background-color: #2196F3;
+}
+
+/* Colores por ranking */
+li.capitan {
+    background-color: #FFD700; /* Amarillo */
+    color: #000;
+}
+
+li.mejor {
+    background-color: #2196F3; /* Azul */
+}
+
+li.normal {
+    background-color: #555; /* Gris */
+}
+
+li.peor {
+    background-color: #F44336; /* Rojo */
+}
+
+#minuto {
+    font-size: 2em;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.log {
+    height: 200px;
+    overflow-y: auto;
+    background-color: #222;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.log p {
+    margin: 3px 0;
+}
+
+.resumen-section {
+    background-color: #1a1a1a;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.gol-h1 {
+    color: #4CAF50;
+    font-weight: bold;
+}
+
+.gol-h2 {
+    color: #2196F3;
+    font-weight: bold;
+}
+
+.medio-tiempo {
+    color: #FFC107;
+    font-weight: bold;
+}
+
+.final-partido {
+    color: #F44336;
+    font-weight: bold;
+}
+
+.botones-simulacion {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.botones-simulacion button {
+    flex: 1;
+    min-width: 150px;
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+    .hotels {
+        flex-direction: column;
+    }
+}
